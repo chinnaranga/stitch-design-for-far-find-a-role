@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings | FAR</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-highest": "#d3deea",
+                      "on-tertiary-container": "#005a3c",
+                      "surface-container-high": "#dae4ef",
+                      "outline": "#70787f",
+                      "inverse-on-surface": "#969ea6",
+                      "tertiary-fixed": "#69f6b8",
+                      "on-primary-container": "#003655",
+                      "on-primary-fixed-variant": "#003f63",
+                      "primary-container": "#67bafd",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#ffc885",
+                      "on-secondary-container": "#663f00",
+                      "on-primary": "#ebf3ff",
+                      "on-secondary-fixed-variant": "#724700",
+                      "tertiary": "#006947",
+                      "on-tertiary": "#c8ffe0",
+                      "surface-dim": "#cad6e2",
+                      "on-error-container": "#570008",
+                      "on-tertiary-fixed": "#00452d",
+                      "surface": "#f1f7ff",
+                      "outline-variant": "#a7aeb6",
+                      "secondary-fixed": "#ffc885",
+                      "surface-container": "#e0e9f4",
+                      "primary-fixed": "#67bafd",
+                      "inverse-primary": "#67bafd",
+                      "primary": "#006094",
+                      "on-tertiary-fixed-variant": "#006544",
+                      "surface-tint": "#006094",
+                      "error-dim": "#9f0519",
+                      "error": "#b31b25",
+                      "surface-bright": "#f1f7ff",
+                      "on-background": "#282f36",
+                      "tertiary-dim": "#005c3d",
+                      "tertiary-container": "#69f6b8",
+                      "error-container": "#fb5151",
+                      "surface-container-low": "#e9f2fb",
+                      "inverse-surface": "#080f15",
+                      "on-secondary": "#fff0e3",
+                      "on-primary-fixed": "#001d31",
+                      "secondary": "#815100",
+                      "on-secondary-fixed": "#4c2e00",
+                      "surface-variant": "#d3deea",
+                      "secondary-dim": "#714600",
+                      "on-error": "#ffefee",
+                      "background": "#f1f7ff",
+                      "on-surface-variant": "#555c64",
+                      "tertiary-fixed-dim": "#58e7ab",
+                      "primary-fixed-dim": "#58acef",
+                      "primary-dim": "#005482",
+                      "secondary-fixed-dim": "#ffb554",
+                      "on-surface": "#282f36"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Plus Jakarta Sans"],
+                      "body": ["Manrope"],
+                      "label": ["Manrope"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            vertical-align: middle;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-sky-50/80 dark:bg-slate-950/80 backdrop-blur-xl fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 w-full shadow-[0_10px_30px_rgba(40,47,54,0.05)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-sky-900 dark:text-sky-100 cursor-pointer transition-colors hover:bg-sky-100/50 p-2 rounded-full">menu</span>
+<span class="text-2xl font-black text-sky-900 dark:text-sky-100 italic font-plus-jakarta-sans tracking-tight">far |</span>
+</div>
+<div class="flex items-center">
+<img alt="Profile" class="w-8 h-8 rounded-full ring-2 ring-primary-container cursor-pointer active:scale-95 transition-transform" data-alt="Professional studio portrait of a young creative professional with a friendly expression and soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG6hKv5fKHQLgUT-8rt09ZT_m1ogtvBwRNF4-V69Cgyorbs2Nbr3tavBSrKPpWrnMmeY3f4TysBf1UVU4ulnFFcpAw7ZtUWoiTrRCviECL7QipuqlKWrMaQfDnqHR5P1WJHjPsiJQUD1VBg4P2tT6_EPi1GKYCNWFMkmp_0TPePsp5kQJjWsAJftpjLHAxcJCN5GRszlzZxCw3g-4xdJLkIYHd25b2aMam_Kie-Ko2nuKyXlgHXai8i1VrbBa29u692J5JY2tkwHnN"/>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Profile Anchor -->
+<section class="mb-10 text-center">
+<div class="relative inline-block mb-4">
+<img alt="Large Profile" class="w-24 h-24 rounded-full shadow-lg border-4 border-surface-container-lowest" data-alt="Close up of a confident female professional looking at the camera with a soft teal gradient background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3rvrsJWc53Zc-8w5ztYYFZF4Vx-JuNVpLofFz87yEK8IwCh2EccRvSHuKYek12GlzsBI1N375ypqAk6b357H9elqsMs39ZC2tPmmRjIYQZjv5mrYu2YSAnx0U51uirH_YeY2QJoP5t54Bxfm-DufRnJuConY_G3JYHK0hkUdgONNrwO8rr8Tc5e0Vjhz3RyhXwjc8zrvqW4XTvlDSl7tbu3dbrXSro-jQoFCqp_XfrOcsn03fjm58sIDWx-YDccUzxz-LTcZAKT7j"/>
+<div class="absolute bottom-0 right-0 bg-primary p-1.5 rounded-full text-on-primary shadow-lg border-2 border-surface">
+<span class="material-symbols-outlined text-sm">edit</span>
+</div>
+</div>
+<h1 class="text-2xl font-extrabold tracking-tight text-on-surface">Alex Rivera</h1>
+<p class="text-on-surface-variant font-medium text-sm">Senior Product Designer</p>
+</section>
+<!-- Settings Groups -->
+<div class="space-y-6">
+<!-- Account Settings -->
+<div class="bg-surface-container-low rounded-xl p-1">
+<div class="px-4 py-3">
+<span class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Account Settings</span>
+</div>
+<div class="bg-surface-container-lowest rounded-[1rem] overflow-hidden">
+<button class="w-full flex items-center justify-between px-5 py-4 hover:bg-sky-50/50 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="bg-primary/10 p-2 rounded-xl text-primary">
+<span class="material-symbols-outlined">person_outline</span>
+</div>
+<div class="text-left">
+<p class="font-semibold text-on-surface">Personal Information</p>
+<p class="text-xs text-on-surface-variant">Name, email, and location</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between px-5 py-4 hover:bg-sky-50/50 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="bg-primary/10 p-2 rounded-xl text-primary">
+<span class="material-symbols-outlined">shield_person</span>
+</div>
+<div class="text-left">
+<p class="font-semibold text-on-surface">Security &amp; Password</p>
+<p class="text-xs text-on-surface-variant">2FA, password management</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Notifications & Alerts -->
+<div class="bg-surface-container-low rounded-xl p-1">
+<div class="px-4 py-3">
+<span class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Notifications &amp; Alerts</span>
+</div>
+<div class="bg-surface-container-lowest rounded-[1rem] overflow-hidden">
+<div class="flex items-center justify-between px-5 py-4">
+<div class="flex items-center gap-4">
+<div class="bg-secondary-container/20 p-2 rounded-xl text-secondary">
+<span class="material-symbols-outlined">notifications_active</span>
+</div>
+<div class="text-left">
+<p class="font-semibold text-on-surface">Push Notifications</p>
+<p class="text-xs text-on-surface-variant">Mobile app alerts</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<button class="w-full flex items-center justify-between px-5 py-4 hover:bg-sky-50/50 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="bg-secondary-container/20 p-2 rounded-xl text-secondary">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div class="text-left">
+<p class="font-semibold text-on-surface">Job Alerts</p>
+<p class="text-xs text-on-surface-variant">4 active roles being tracked</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="bg-secondary text-on-secondary text-[10px] px-2 py-0.5 rounded-full font-bold">4 NEW</span>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Privacy -->
+<div class="bg-surface-container-low rounded-xl p-1">
+<div class="px-4 py-3">
+<span class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Privacy</span>
+</div>
+<div class="bg-surface-container-lowest rounded-[1rem] overflow-hidden">
+<div class="flex items-center justify-between px-5 py-4">
+<div class="flex items-center gap-4">
+<div class="bg-tertiary-container/20 p-2 rounded-xl text-tertiary">
+<span class="material-symbols-outlined">visibility</span>
+</div>
+<div class="text-left">
+<p class="font-semibold text-on-surface">Profile Visibility</p>
+<p class="text-xs text-on-surface-variant">Visible to verified recruiters</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-tertiary"></div>
+</label>
+</div>
+<button class="w-full flex items-center justify-between px-5 py-4 hover:bg-sky-50/50 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="bg-tertiary-container/20 p-2 rounded-xl text-tertiary">
+<span class="material-symbols-outlined">policy</span>
+</div>
+<div class="text-left">
+<p class="font-semibold text-on-surface">Data &amp; Privacy Policy</p>
+<p class="text-xs text-on-surface-variant">Managed your stored data</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Logout -->
+<button class="w-full mt-8 py-4 px-6 bg-surface-container-lowest text-error font-bold rounded-2xl flex items-center justify-center gap-2 hover:bg-error/5 active:scale-95 transition-all shadow-[0_4px_20px_rgba(40,47,54,0.02)]">
+<span class="material-symbols-outlined">logout</span>
+                Log Out
+            </button>
+<p class="text-center text-outline-variant text-[10px] font-label uppercase tracking-[0.2em] pt-4">FAR Version 2.4.0 (Stable)</p>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-sky-50/80 dark:bg-slate-950/80 backdrop-blur-xl z-50 rounded-t-[1.5rem] shadow-[0_-4px_20px_rgba(40,47,54,0.05)] md:hidden">
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Jobs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="Insights">insights</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Pulse</span>
+</a>
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="Assignment_turned_in">assignment_turned_in</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Tracker</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-sky-200/50 dark:bg-sky-900/50 text-sky-900 dark:text-sky-100 rounded-2xl px-4 py-1 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

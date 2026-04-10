@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FAR | Recruiter Messaging</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#d3deea",
+                    "on-tertiary-container": "#005a3c",
+                    "surface-container-high": "#dae4ef",
+                    "outline": "#70787f",
+                    "inverse-on-surface": "#969ea6",
+                    "tertiary-fixed": "#69f6b8",
+                    "on-primary-container": "#003655",
+                    "on-primary-fixed-variant": "#003f63",
+                    "primary-container": "#67bafd",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#ffc885",
+                    "on-secondary-container": "#663f00",
+                    "on-primary": "#ebf3ff",
+                    "on-secondary-fixed-variant": "#724700",
+                    "tertiary": "#006947",
+                    "on-tertiary": "#c8ffe0",
+                    "surface-dim": "#cad6e2",
+                    "on-error-container": "#570008",
+                    "on-tertiary-fixed": "#00452d",
+                    "surface": "#f1f7ff",
+                    "outline-variant": "#a7aeb6",
+                    "secondary-fixed": "#ffc885",
+                    "surface-container": "#e0e9f4",
+                    "primary-fixed": "#67bafd",
+                    "inverse-primary": "#67bafd",
+                    "primary": "#006094",
+                    "on-tertiary-fixed-variant": "#006544",
+                    "surface-tint": "#006094",
+                    "error-dim": "#9f0519",
+                    "error": "#b31b25",
+                    "surface-bright": "#f1f7ff",
+                    "on-background": "#282f36",
+                    "tertiary-dim": "#005c3d",
+                    "tertiary-container": "#69f6b8",
+                    "error-container": "#fb5151",
+                    "surface-container-low": "#e9f2fb",
+                    "inverse-surface": "#080f15",
+                    "on-secondary": "#fff0e3",
+                    "on-primary-fixed": "#001d31",
+                    "secondary": "#815100",
+                    "on-secondary-fixed": "#4c2e00",
+                    "surface-variant": "#d3deea",
+                    "secondary-dim": "#714600",
+                    "on-error": "#ffefee",
+                    "background": "#f1f7ff",
+                    "on-surface-variant": "#555c64",
+                    "tertiary-fixed-dim": "#58e7ab",
+                    "primary-fixed-dim": "#58acef",
+                    "primary-dim": "#005482",
+                    "secondary-fixed-dim": "#ffb554",
+                    "on-surface": "#282f36"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .message-gradient {
+            background: linear-gradient(135deg, #67bafd 0%, #006094 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-sky-50/80 dark:bg-slate-950/80 backdrop-blur-xl fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 w-full shadow-[0_10px_30px_rgba(40,47,54,0.05)]">
+<div class="flex items-center gap-4">
+<button class="text-sky-900 dark:text-sky-100 hover:bg-sky-100/50 dark:hover:bg-sky-900/50 transition-colors p-2 rounded-full scale-95 active:duration-150">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="font-plus-jakarta-sans font-bold tracking-tight text-2xl font-black text-sky-900 dark:text-sky-100 italic">far |</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="text-sky-900 dark:text-sky-100 hover:bg-sky-100/50 dark:hover:bg-sky-900/50 transition-colors p-2 rounded-full scale-95 active:duration-150">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden ring-2 ring-primary-container/30">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Professional headshot of a young creative professional with a clean background and warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfGPUQDGyazinwCxzY8DfPDmd0Ga3B0WKzgPc-CY-2ZBVfVxSrRYnGQh3VIW0OclTSjgEDF9wiAbmIXx4_4ITObpwkjWAY8jnCvQnj6CT_iF31J7p_maSeePiiBhq4vwDF7H_1SNoK5INDkQTVjdWytV-7yQvQqVpTY2E3q4XbsQlHSwHR02qdIEkHclA-yDq-d_D0tiUXCP9RvYXF6Txc9jORKr4DrsNpqUOL4hg-G-ZP07m30D3f_ve88hRPblUEm3fLR44jDpjd"/>
+</div>
+</div>
+</header>
+<main class="pt-20 pb-28 px-4 max-w-2xl mx-auto min-h-screen">
+<!-- Search & Filter Cluster (Custom Component) -->
+<div class="mb-8 mt-4">
+<div class="flex flex-col gap-6">
+<div class="flex justify-between items-end">
+<div>
+<p class="font-label text-[10px] uppercase tracking-[0.2em] text-primary font-bold mb-1">Recent Activities</p>
+<h1 class="font-headline text-3xl font-extrabold text-on-surface tracking-tight">Pulse</h1>
+</div>
+<div class="flex gap-2">
+<span class="h-10 w-10 flex items-center justify-center rounded-full bg-surface-container-highest text-primary">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+</span>
+</div>
+</div>
+<!-- Featured Conversation (Asymmetric Highlight) -->
+<div class="relative overflow-hidden p-6 rounded-[2rem] message-gradient text-on-primary shadow-xl group">
+<div class="absolute top-0 right-0 -mr-8 -mt-8 w-32 h-32 bg-white/10 rounded-full blur-3xl group-hover:bg-white/20 transition-all duration-700"></div>
+<div class="relative z-10 flex items-start justify-between mb-4">
+<div class="flex gap-4">
+<div class="relative">
+<img alt="Sarah J." class="w-14 h-14 rounded-2xl object-cover ring-2 ring-white/20 shadow-lg" data-alt="Modern corporate professional woman headshot with friendly expression and studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzXEy1Dd5R4jgPlyZmnJUjJSIGD7d5ScggX_POTXU4GMsTONaSw-dTHbXXWhJYhW9gtPay-IFrnSUaEz776Q-E1NKMv4Hf-DtOaOZL0rxdkmann78UTbrb9hNMsGxriPmnu-J6h6KImlVa8KE7rzGahfT2Jypy7UJAz5PpCIOpOIEwSN7dV45RGBfUJ3JYeGyicZW_cdsTb-9SSFlkntqcFekhn06GjKHEePouowvBuAmEfDBef8zHiXpt6vgXcBO4OQln9OqVBrrK"/>
+<span class="absolute -bottom-1 -right-1 w-4 h-4 bg-tertiary rounded-full border-2 border-primary ring-2 ring-primary/20"></span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg">Sarah Jenkins</h3>
+<p class="text-on-primary/80 text-sm font-medium">Lead Tech Recruiter at Linear</p>
+</div>
+</div>
+<span class="font-label text-[10px] bg-white/20 backdrop-blur-md px-3 py-1 rounded-full font-bold">URGENT</span>
+</div>
+<div class="relative z-10 bg-white/10 backdrop-blur-sm rounded-xl p-4 mt-2">
+<p class="text-sm italic leading-relaxed text-white">"We've reviewed your portfolio and the Senior Design role seems like a perfect match. Can we chat tomorrow?"</p>
+<div class="mt-3 flex justify-between items-center">
+<span class="font-label text-[10px] text-white/60">2m ago</span>
+<button class="text-xs font-bold bg-white text-primary px-4 py-2 rounded-full shadow-sm">Reply Now</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Conversation List -->
+<section class="space-y-3">
+<h2 class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant font-bold px-2 mb-4">Active Threads</h2>
+<!-- Conversation Entry 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex gap-4 transition-all hover:bg-surface-container-low cursor-pointer shadow-[0_4px_12px_rgba(40,47,54,0.02)]">
+<div class="flex-shrink-0 w-12 h-12">
+<img alt="Recruiter" class="w-full h-full rounded-xl object-cover" data-alt="Portrait of a male tech professional with glasses in a minimalist modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZikAVb3usdxwiHkFxI0kTjwlNkDUbzfguAuQp5JgtPfDhx7HiUT1-enMsaXhZ4DycgyDjKkx8u8xkV6Bl5f_-Xv8l2Fmc_mS7rRd7pJAz3istV-s9kiLid7wmzwECLAB1dNkvSXgFtaA74TTPsExRZDPE4Y0pGs4muV0KDKKe3rPCs_2XmomBZ2SlfcbM3JiS8P-qH7UD5xQoAYSeOltXtAw0BKS926B0-z9wkoczf2CVUHVzUzL3qRMjfkfSisdrkw2ouSKs9k2c"/>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-start mb-1">
+<div class="flex items-center gap-2">
+<span class="font-headline font-bold text-on-surface truncate">David Chen</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="text-xs font-medium text-primary">Stripe</span>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant/60 font-label">1H AGO</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate font-medium">The interview panel was very impressed with your case study presentation.</p>
+</div>
+</div>
+<!-- Conversation Entry 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex gap-4 transition-all hover:bg-surface-container-low cursor-pointer shadow-[0_4px_12px_rgba(40,47,54,0.02)] border-l-4 border-primary">
+<div class="flex-shrink-0 w-12 h-12 relative">
+<img alt="Recruiter" class="w-full h-full rounded-xl object-cover" data-alt="Professional female recruiter with a confident smile against a blurred architectural background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzCHnI95-xhmmy6BD4-5aBDwdNbDWl0ZZaN53fsWwyUcOPoNlGB23TSEHXN6mOWn5mTdGCkjClvmGRewjxKUdUm4lMf6aIA3YU0ZTtAUCEi1RLvlN9B90wy5TrwldIQhW4NY_PHi6b04SxPjUXsce1e42ByDlc5EXB-zQlJols6PXw-gOGrxkwn6C6WAzwgDzM8q36LLXj-W4pD2zhrZ3II7a2BU7GFh8XD9k-KOti0evKKAbBFA7tCCyPizFRnKtrD07yarY7fd0U"/>
+<span class="absolute -top-1 -right-1 w-3 h-3 bg-error rounded-full border-2 border-surface-container-lowest"></span>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-start mb-1">
+<div class="flex items-center gap-2">
+<span class="font-headline font-bold text-on-surface truncate">Maya Rodriguez</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="text-xs font-medium text-primary">Airbnb</span>
+</div>
+<span class="text-[10px] font-bold text-primary font-label">JUST NOW</span>
+</div>
+<p class="text-sm text-on-surface font-bold truncate">I've attached the formal offer letter for the Lead UX position!</p>
+</div>
+</div>
+<!-- Conversation Entry 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex gap-4 transition-all hover:bg-surface-container-low cursor-pointer shadow-[0_4px_12px_rgba(40,47,54,0.02)]">
+<div class="flex-shrink-0 w-12 h-12">
+<div class="w-full h-full bg-surface-container-high rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="apartment">apartment</span>
+</div>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-start mb-1">
+<div class="flex items-center gap-2">
+<span class="font-headline font-bold text-on-surface truncate">Figma Talent Team</span>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant/60 font-label">YESTERDAY</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate font-medium">Thank you for your interest in the Product Designer role. We'll be...</p>
+</div>
+</div>
+<!-- Conversation Entry 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex gap-4 transition-all hover:bg-surface-container-low cursor-pointer shadow-[0_4px_12px_rgba(40,47,54,0.02)]">
+<div class="flex-shrink-0 w-12 h-12">
+<img alt="Recruiter" class="w-full h-full rounded-xl object-cover" data-alt="Young male recruiter in professional business casual attire looking directly at camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb1Kcg7iQybhuLIPJpKWF1zpqca8qU5ZruePnoR9ncrQTOQLL1q7lkou6SajKDMoqW2RBO95ukwKZcp0Edl_zO01bipILFdlCnb9zF4gdwMvV07QTNprmPug_GtJ8v3a3lJjZajH1z1adBYv8Af0PSbX9PDKpBbPh-NguCGocQ6Nl0Xse2YjRBoGjWkrqtCUar8josh29tEy3rSN-wMxdSAGY2HIJ2sn7aZhPzEaJ0Gv2D7ZvNvrjsMzKA1vmrO3hZQhWXDRg7C8oN"/>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-start mb-1">
+<div class="flex items-center gap-2">
+<span class="font-headline font-bold text-on-surface truncate">Marcus Wright</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="text-xs font-medium text-primary">Vercel</span>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant/60 font-label">SEP 24</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate font-medium">Just following up on our call from earlier this week. Do you have any...</p>
+</div>
+</div>
+<!-- Conversation Entry 5 (Glassmorphism Archive Concept) -->
+<div class="bg-surface-container-low/40 rounded-xl p-4 flex gap-4 border border-white/20 backdrop-blur-sm grayscale opacity-70">
+<div class="flex-shrink-0 w-12 h-12">
+<img alt="Recruiter" class="w-full h-full rounded-xl object-cover" data-alt="Female professional with short hair and neutral expression in a soft-lit environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLtOg3cqmqO_OJw1AFjyFGUH4Ze9H14ToPm-8KIkL14KmZmmE9ZlzagT_cCW_ro6nZXXExmAne7J4vXcSzuDkAOprZKByoerxGJDAOYxbkUw-vvpL7k3jJyR1qyzkGDGL2IZF3aHpppVIW4zIky7A0A1Brk0P9YvMnjdhEHk6fLD46XtwTkzl53N9pmWIftREyUPqMq4UIKywmeAp3NwlHSAafhp6iOmSF4a8Hg8_A_uFYCeFJ6pmptVmgVQLfdpIeFDn4Zs18AMYy"/>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-start mb-1">
+<div class="flex items-center gap-2">
+<span class="font-headline font-bold text-on-surface truncate">Elena Kostic</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="text-xs font-medium text-primary">Raycast</span>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant/60 font-label">ARCHIVED</span>
+</div>
+<p class="text-sm text-on-surface-variant truncate font-medium">Position filled. We will keep your resume on file for future...</p>
+</div>
+</div>
+</section>
+<!-- Floating Action Button Contextual -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center active:scale-90 transition-transform z-40">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-sky-50/80 dark:bg-slate-950/80 backdrop-blur-xl z-50 rounded-t-[1.5rem] shadow-[0_-4px_20px_rgba(40,47,54,0.05)]">
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 dark:hover:text-sky-100 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Jobs</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-sky-200/50 dark:bg-sky-900/50 text-sky-900 dark:text-sky-100 rounded-2xl px-4 py-1 hover:text-sky-900 dark:hover:text-sky-100 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="Insights" style="font-variation-settings: 'FILL' 1;">insights</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Pulse</span>
+</a>
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 dark:hover:text-sky-100 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 dark:hover:text-sky-100 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="Assignment_turned_in">assignment_turned_in</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Tracker</span>
+</a>
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 dark:hover:text-sky-100 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

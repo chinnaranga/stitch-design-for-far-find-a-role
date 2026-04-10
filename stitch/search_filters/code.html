@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-dim": "#714600",
+                        "on-surface": "#282f36",
+                        "surface-tint": "#006094",
+                        "on-tertiary-container": "#005a3c",
+                        "on-background": "#282f36",
+                        "outline": "#70787f",
+                        "on-error-container": "#570008",
+                        "tertiary-fixed-dim": "#58e7ab",
+                        "on-primary": "#ebf3ff",
+                        "surface-container": "#e0e9f4",
+                        "inverse-surface": "#080f15",
+                        "surface-container-highest": "#d3deea",
+                        "inverse-on-surface": "#969ea6",
+                        "on-tertiary-fixed-variant": "#006544",
+                        "error-container": "#fb5151",
+                        "surface": "#f1f7ff",
+                        "on-secondary": "#fff0e3",
+                        "on-secondary-fixed-variant": "#724700",
+                        "tertiary-fixed": "#69f6b8",
+                        "tertiary-container": "#69f6b8",
+                        "primary-fixed-dim": "#58acef",
+                        "on-tertiary": "#c8ffe0",
+                        "primary-fixed": "#67bafd",
+                        "on-primary-container": "#003655",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#67bafd",
+                        "on-primary-fixed-variant": "#003f63",
+                        "on-surface-variant": "#555c64",
+                        "secondary-container": "#ffc885",
+                        "background": "#f1f7ff",
+                        "surface-variant": "#d3deea",
+                        "on-primary-fixed": "#001d31",
+                        "primary": "#006094",
+                        "tertiary-dim": "#005c3d",
+                        "primary-dim": "#005482",
+                        "secondary": "#815100",
+                        "tertiary": "#006947",
+                        "error-dim": "#9f0519",
+                        "on-error": "#ffefee",
+                        "inverse-primary": "#67bafd",
+                        "outline-variant": "#a7aeb6",
+                        "secondary-fixed-dim": "#ffb554",
+                        "error": "#b31b25",
+                        "on-tertiary-fixed": "#00452d",
+                        "secondary-fixed": "#ffc885",
+                        "surface-container-high": "#dae4ef",
+                        "surface-dim": "#cad6e2",
+                        "surface-container-low": "#e9f2fb",
+                        "surface-bright": "#f1f7ff",
+                        "on-secondary-fixed": "#4c2e00",
+                        "on-secondary-container": "#663f00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar { width: 0px; background: transparent; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar Shell -->
+<header class="w-full top-0 sticky bg-[#f1f7ff] dark:bg-slate-900 z-50">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-[#006094] dark:text-sky-400 hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-plus-jakarta-sans font-bold text-xl font-black text-[#006094] tracking-tighter">far |</h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden active:scale-95 duration-200 cursor-pointer">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="Professional headshot of a creative woman with confident expression and soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt9_ZUWij0y7-6Z5PfD_gJui40bLLquTmWTlonMR2FRpbCu7xrGs-zGQJq2dC47lx1DYrbaKvRWB8yAYzLy-ktfCOi0mGNnwjXkcrtip7xcpg73eVKwdvTF43Dmek0dU0WR9I1wvTuMomluHF5LKG04cR2I-nuZqT-R6BPSr2I4LQ5bTqBOt1S3s1x8gHdAyjgSXB9YeUlzY_GykV8t6bQs1EuWhBhskK3-vQRDTWQYjrmaDe7_vQZ7wwe8tlSZHifwCY3pDBg77ay"/>
+</div>
+</div>
+</header>
+<main class="px-6 pb-32 max-w-4xl mx-auto">
+<!-- Search Header -->
+<div class="mt-8 mb-10">
+<h2 class="font-headline text-3xl font-extrabold tracking-tight text-on-surface mb-2">Find Your Next Chapter</h2>
+<p class="text-on-surface-variant font-medium">Curate your career path with precision.</p>
+</div>
+<!-- Search Bar -->
+<div class="relative group mb-12">
+<div class="absolute inset-y-0 left-5 flex items-center pointer-events-none text-primary">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</div>
+<input class="w-full bg-surface-container-lowest py-5 pl-14 pr-6 rounded-xl shadow-[0_10px_30px_rgba(40,47,54,0.05)] border-none focus:ring-2 focus:ring-primary/20 transition-all font-medium text-lg placeholder:text-outline" placeholder="Job title, keywords, or company..." type="text"/>
+</div>
+<!-- Filter Sections: Bento-ish Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Job Type -->
+<section class="bg-surface-container-low p-6 rounded-xl">
+<label class="font-label text-[11px] font-bold uppercase tracking-widest text-on-surface-variant mb-4 block">Job Type</label>
+<div class="flex flex-wrap gap-2">
+<button class="px-5 py-2.5 rounded-full bg-primary text-on-primary font-bold text-sm transition-all">Full-time</button>
+<button class="px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-highest transition-all">Part-time</button>
+<button class="px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-highest transition-all">Contract</button>
+<button class="px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-highest transition-all">Remote</button>
+</div>
+</section>
+<!-- Experience Level -->
+<section class="bg-surface-container-low p-6 rounded-xl">
+<label class="font-label text-[11px] font-bold uppercase tracking-widest text-on-surface-variant mb-4 block">Experience Level</label>
+<div class="flex flex-wrap gap-2">
+<button class="px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-highest transition-all">Entry Level</button>
+<button class="px-5 py-2.5 rounded-full bg-primary text-on-primary font-bold text-sm transition-all">Mid Level</button>
+<button class="px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-highest transition-all">Senior</button>
+<button class="px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-highest transition-all">Lead</button>
+</div>
+</section>
+<!-- Location Filter -->
+<section class="bg-surface-container-low p-6 rounded-xl md:col-span-2">
+<div class="flex justify-between items-center mb-4">
+<label class="font-label text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">Location</label>
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold text-primary">Current Location</span>
+<div class="w-10 h-6 bg-primary-container rounded-full relative p-1 cursor-pointer">
+<div class="absolute right-1 top-1 w-4 h-4 bg-primary rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-xl" data-icon="location_on">location_on</span>
+<input class="w-full bg-surface-container-lowest py-4 pl-12 pr-4 rounded-xl border-none focus:ring-0 font-bold text-on-surface" type="text" value="San Francisco, CA"/>
+</div>
+</section>
+<!-- Salary Range -->
+<section class="bg-surface-container-low p-6 rounded-xl md:col-span-2">
+<div class="flex justify-between items-center mb-8">
+<label class="font-label text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">Salary Range (Annual)</label>
+<span class="font-headline font-bold text-primary">$120k — $250k+</span>
+</div>
+<div class="relative h-2 bg-surface-container-highest rounded-full mb-2">
+<div class="absolute left-[30%] right-[10%] h-full bg-primary rounded-full"></div>
+<div class="absolute left-[30%] top-1/2 -translate-y-1/2 w-6 h-6 bg-white border-4 border-primary rounded-full shadow-lg cursor-pointer"></div>
+<div class="absolute right-[10%] top-1/2 -translate-y-1/2 w-6 h-6 bg-white border-4 border-primary rounded-full shadow-lg cursor-pointer"></div>
+</div>
+<div class="flex justify-between text-[10px] font-black text-outline uppercase tracking-tighter mt-4">
+<span>$50k</span>
+<span>$150k</span>
+<span>$250k</span>
+<span>$300k+</span>
+</div>
+</section>
+<!-- Advanced Toggles -->
+<section class="bg-surface-container-low p-6 rounded-xl md:col-span-2 flex flex-col sm:flex-row gap-6">
+<div class="flex-1 flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline" data-icon="visibility_off">visibility_off</span>
+<span class="font-bold text-sm">Hide Applied Jobs</span>
+</div>
+<div class="w-10 h-6 bg-surface-container-highest rounded-full relative p-1 cursor-pointer">
+<div class="w-4 h-4 bg-white rounded-full shadow-sm transition-transform translate-x-4"></div>
+</div>
+</div>
+<div class="flex-1 flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary" data-icon="new_releases">new_releases</span>
+<span class="font-bold text-sm">Show NEW only</span>
+</div>
+<div class="w-10 h-6 bg-tertiary/20 rounded-full relative p-1 cursor-pointer">
+<div class="w-4 h-4 bg-tertiary rounded-full shadow-sm transition-transform translate-x-4"></div>
+</div>
+</div>
+</section>
+</div>
+<!-- Sticky Bottom Actions -->
+<div class="fixed bottom-24 left-0 w-full px-6 flex flex-col md:flex-row gap-3 max-w-4xl mx-auto md:relative md:bottom-0 md:mt-12 md:px-0">
+<button class="w-full md:flex-[2] py-5 rounded-full bg-gradient-to-r from-primary-container to-primary text-on-primary font-bold text-lg shadow-xl hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+                Apply Filters
+                <span class="material-symbols-outlined text-lg" data-icon="tune">tune</span>
+</button>
+<button class="w-full md:flex-1 py-5 rounded-full bg-surface-container-highest text-on-surface font-bold text-lg hover:bg-surface-dim active:scale-[0.98] transition-all">
+                Reset All
+            </button>
+</div>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-[1.5rem] bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-10px_30px_rgba(40,47,54,0.05)]">
+<div class="flex justify-around items-center pt-3 pb-8 px-4 w-full">
+<div class="flex flex-col items-center justify-center text-[#006094] dark:text-sky-400 font-extrabold active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="search" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-manrope text-[11px] uppercase tracking-widest mt-1">Search</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#006094] transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="target">target</span>
+<span class="font-manrope text-[11px] uppercase tracking-widest mt-1">Matches</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#006094] transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-manrope text-[11px] uppercase tracking-widest mt-1">Saved</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#006094] transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-manrope text-[11px] uppercase tracking-widest mt-1">Profile</span>
+</div>
+</div>
+</nav>
+</body></html>

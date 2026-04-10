@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile | Find A Role</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#005a3c",
+                        "on-secondary": "#fff0e3",
+                        "error-dim": "#9f0519",
+                        "on-error": "#ffefee",
+                        "secondary-dim": "#714600",
+                        "tertiary-fixed": "#69f6b8",
+                        "on-tertiary": "#c8ffe0",
+                        "surface-tint": "#006094",
+                        "tertiary-fixed-dim": "#58e7ab",
+                        "surface-container": "#e0e9f4",
+                        "on-tertiary-fixed-variant": "#006544",
+                        "on-error-container": "#570008",
+                        "on-primary-fixed": "#001d31",
+                        "tertiary": "#006947",
+                        "primary": "#006094",
+                        "on-secondary-container": "#663f00",
+                        "on-background": "#282f36",
+                        "on-primary-container": "#003655",
+                        "error": "#b31b25",
+                        "surface-container-highest": "#d3deea",
+                        "secondary-fixed-dim": "#ffb554",
+                        "primary-fixed": "#67bafd",
+                        "primary-fixed-dim": "#58acef",
+                        "surface-variant": "#d3deea",
+                        "on-surface-variant": "#555c64",
+                        "surface-bright": "#f1f7ff",
+                        "on-primary-fixed-variant": "#003f63",
+                        "surface-container-low": "#e9f2fb",
+                        "primary-container": "#67bafd",
+                        "outline-variant": "#a7aeb6",
+                        "surface-container-high": "#dae4ef",
+                        "secondary": "#815100",
+                        "on-surface": "#282f36",
+                        "inverse-surface": "#080f15",
+                        "background": "#f1f7ff",
+                        "tertiary-container": "#69f6b8",
+                        "secondary-container": "#ffc885",
+                        "inverse-primary": "#67bafd",
+                        "tertiary-dim": "#005c3d",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffc885",
+                        "on-tertiary-fixed": "#00452d",
+                        "primary-dim": "#005482",
+                        "on-secondary-fixed": "#4c2e00",
+                        "on-secondary-fixed-variant": "#724700",
+                        "surface": "#f1f7ff",
+                        "outline": "#70787f",
+                        "on-primary": "#ebf3ff",
+                        "surface-dim": "#cad6e2",
+                        "inverse-on-surface": "#969ea6",
+                        "error-container": "#fb5151"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f1f7ff;
+            color: #282f36;
+            font-family: 'Manrope', sans-serif;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface min-h-screen pb-32">
+<!-- Top Navigation Bar (Shared Component Strategy) -->
+<header class="fixed top-0 w-full z-50 bg-sky-50/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm dark:shadow-none flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-2 text-sky-800 dark:text-sky-400 font-plus-jakarta font-bold text-lg tracking-tight hover:bg-sky-100/50 transition-colors p-2 rounded-xl scale-95 active:scale-90 duration-200" onclick="window.location.href='{{DATA:SCREEN:SCREEN_14}}'">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+                Browse Jobs
+            </button>
+</div>
+<div class="text-sky-900 dark:text-white font-black italic tracking-tighter text-xl">
+            far |
+        </div>
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-bold overflow-hidden border-2 border-white">
+            JD
+        </div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 px-6 max-w-4xl mx-auto">
+<!-- Profile Header Section -->
+<section class="flex flex-col md:flex-row items-center md:items-end gap-8 mb-12 animate-in fade-in slide-in-from-bottom-4 duration-700">
+<div class="relative">
+<div class="w-32 h-32 md:w-40 md:h-40 rounded-full bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center text-white text-4xl md:text-5xl font-headline font-extrabold shadow-xl border-4 border-surface-container-lowest">
+                    JD
+                </div>
+<div class="absolute bottom-2 right-2 bg-secondary text-on-secondary p-2 rounded-full shadow-lg border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span>
+</div>
+</div>
+<div class="flex-1 text-center md:text-left space-y-2">
+<div class="inline-block px-3 py-1 bg-tertiary-container text-on-tertiary-container rounded-full text-[10px] font-label font-extrabold uppercase tracking-widest mb-2">
+                    Verified Professional
+                </div>
+<h1 class="text-4xl font-headline font-extrabold text-on-background tracking-tight">John Doe</h1>
+<p class="text-on-surface-variant font-medium flex items-center justify-center md:justify-start gap-2">
+<span class="material-symbols-outlined text-lg" data-icon="calendar_month">calendar_month</span>
+                    Member Since March 2023
+                </p>
+</div>
+<div class="flex gap-3">
+<button class="bg-surface-container-lowest text-primary font-headline font-bold px-6 py-3 rounded-full shadow-sm hover:bg-sky-50 transition-all border border-sky-100">
+                    Share Profile
+                </button>
+</div>
+</section>
+<!-- Profile Tabs -->
+<nav class="flex items-center gap-8 border-b border-sky-100/50 mb-10 overflow-x-auto whitespace-nowrap scrollbar-hide">
+<button class="pb-4 text-sm font-headline font-extrabold text-primary border-b-2 border-primary transition-all">Overview</button>
+<button class="pb-4 text-sm font-headline font-bold text-on-surface-variant hover:text-primary transition-all" onclick="window.location.href='{{DATA:SCREEN:SCREEN_17}}'">Application Profile</button>
+<button class="pb-4 text-sm font-headline font-bold text-on-surface-variant hover:text-primary transition-all" onclick="window.location.href='{{DATA:SCREEN:SCREEN_16}}'">Saved</button>
+</nav>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- About Section (Large) -->
+<div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-xl shadow-[0_10px_30px_rgba(40,47,54,0.03)] border-b-4 border-primary-container/20">
+<h3 class="font-headline font-extrabold text-xl mb-4 text-on-background flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="person_search">person_search</span>
+                    About
+                </h3>
+<p class="text-on-surface-variant leading-relaxed font-body">
+                    A dedicated Senior UX Designer with over 8 years of experience in creating human-centric digital experiences. Passionate about bridging the gap between complex business requirements and intuitive user interfaces. I specialize in design systems, accessibility, and high-fidelity prototyping.
+                </p>
+<div class="mt-8 flex flex-wrap gap-2">
+<span class="px-4 py-1.5 bg-surface-container-low text-on-surface-variant rounded-full text-xs font-label font-bold">UX STRATEGY</span>
+<span class="px-4 py-1.5 bg-surface-container-low text-on-surface-variant rounded-full text-xs font-label font-bold">FIGMA</span>
+<span class="px-4 py-1.5 bg-surface-container-low text-on-surface-variant rounded-full text-xs font-label font-bold">ACCESSIBILITY</span>
+<span class="px-4 py-1.5 bg-surface-container-low text-on-surface-variant rounded-full text-xs font-label font-bold">REACT</span>
+</div>
+</div>
+<!-- Contact Information -->
+<div class="bg-white p-8 rounded-xl shadow-[0_10px_30px_rgba(40,47,54,0.03)] flex flex-col gap-6">
+<h3 class="font-headline font-extrabold text-xl text-on-background">Contact info</h3>
+<div class="space-y-6">
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-sky-50 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="text-[10px] font-label font-bold text-on-surface-variant uppercase tracking-tighter">Email</p>
+<p class="font-body font-bold text-on-background">john.doe@curator.io</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-sky-50 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="phone">phone</span>
+</div>
+<div>
+<p class="text-[10px] font-label font-bold text-on-surface-variant uppercase tracking-tighter">Phone</p>
+<p class="font-body font-bold text-on-background">+1 (555) 000-1234</p>
+</div>
+</div>
+<div class="pt-4 mt-4 border-t border-sky-50">
+<button class="w-full flex items-center justify-center gap-2 py-3 bg-secondary-container text-on-secondary-container rounded-full font-headline font-bold text-sm hover:brightness-95 transition-all">
+<span class="material-symbols-outlined text-lg" data-icon="download">download</span>
+                            Resume.pdf
+                        </button>
+</div>
+</div>
+</div>
+<!-- Activity Card -->
+<div class="md:col-span-3 bg-gradient-to-br from-primary to-primary-dim p-8 rounded-xl shadow-lg relative overflow-hidden group">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-white/10 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-1000"></div>
+<div class="relative z-10 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-white">
+<h4 class="font-headline font-extrabold text-2xl mb-1">Looking for a new role?</h4>
+<p class="text-white/80 font-body">Your profile is currently visible to 124 top-tier recruiters.</p>
+</div>
+<button class="bg-white text-primary px-8 py-3 rounded-full font-headline font-bold shadow-xl hover:shadow-2xl transition-all scale-100 active:scale-95">
+                        Manage Visibility
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Shared Component Execution) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl rounded-t-3xl border-t border-sky-100/20 shadow-[0_-10px_30px_rgba(40,47,54,0.05)]">
+<!-- Jobs Tab -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-sky-600 dark:hover:text-sky-300 transition-all cubic-bezier(0.4,0,0.2,1)" href="{{DATA:SCREEN:SCREEN_14}}">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-1">Jobs</span>
+</a>
+<!-- Pulse Tab -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-sky-600 dark:hover:text-sky-300 transition-all cubic-bezier(0.4,0,0.2,1)" href="{{DATA:SCREEN:SCREEN_15}}">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-1">Pulse</span>
+</a>
+<!-- Profile Tab (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-sky-100 dark:bg-sky-900/40 text-sky-900 dark:text-sky-100 rounded-2xl px-3 py-1.5 transition-all cubic-bezier(0.4,0,0.2,1)" href="{{DATA:SCREEN:SCREEN_7}}">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-1">Profile</span>
+</a>
+<!-- Plan Tab -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-sky-600 dark:hover:text-sky-300 transition-all cubic-bezier(0.4,0,0.2,1)" href="{{DATA:SCREEN:SCREEN_13}}">
+<span class="material-symbols-outlined" data-icon="event_note">event_note</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-1">Plan</span>
+</a>
+<!-- Sign Out Tab -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-sky-600 dark:hover:text-sky-300 transition-all cubic-bezier(0.4,0,0.2,1)" href="{{DATA:SCREEN:SCREEN_11}}">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-1">Sign Out</span>
+</a>
+</nav>
+</body></html>

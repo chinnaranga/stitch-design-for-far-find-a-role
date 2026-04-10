@@ -1,0 +1,238 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-highest": "#d3deea",
+            "on-tertiary-container": "#005a3c",
+            "surface-container-high": "#dae4ef",
+            "outline": "#70787f",
+            "inverse-on-surface": "#969ea6",
+            "tertiary-fixed": "#69f6b8",
+            "on-primary-container": "#003655",
+            "on-primary-fixed-variant": "#003f63",
+            "primary-container": "#67bafd",
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#ffc885",
+            "on-secondary-container": "#663f00",
+            "on-primary": "#ebf3ff",
+            "on-secondary-fixed-variant": "#724700",
+            "tertiary": "#006947",
+            "on-tertiary": "#c8ffe0",
+            "surface-dim": "#cad6e2",
+            "on-error-container": "#570008",
+            "on-tertiary-fixed": "#00452d",
+            "surface": "#f1f7ff",
+            "outline-variant": "#a7aeb6",
+            "secondary-fixed": "#ffc885",
+            "surface-container": "#e0e9f4",
+            "primary-fixed": "#67bafd",
+            "inverse-primary": "#67bafd",
+            "primary": "#006094",
+            "on-tertiary-fixed-variant": "#006544",
+            "surface-tint": "#006094",
+            "error-dim": "#9f0519",
+            "error": "#b31b25",
+            "surface-bright": "#f1f7ff",
+            "on-background": "#282f36",
+            "tertiary-dim": "#005c3d",
+            "tertiary-container": "#69f6b8",
+            "error-container": "#fb5151",
+            "surface-container-low": "#e9f2fb",
+            "inverse-surface": "#080f15",
+            "on-secondary": "#fff0e3",
+            "on-primary-fixed": "#001d31",
+            "secondary": "#815100",
+            "on-secondary-fixed": "#4c2e00",
+            "surface-variant": "#d3deea",
+            "secondary-dim": "#714600",
+            "on-error": "#ffefee",
+            "background": "#f1f7ff",
+            "on-surface-variant": "#555c64",
+            "tertiary-fixed-dim": "#58e7ab",
+            "primary-fixed-dim": "#58acef",
+            "primary-dim": "#005482",
+            "secondary-fixed-dim": "#ffb554",
+            "on-surface": "#282f36"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Manrope"],
+            "label": ["Manrope"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body { font-family: 'Manrope', sans-serif; background-color: #f1f7ff; }
+    .headline-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- Top Navigation Shell -->
+<header class="bg-sky-50/80 dark:bg-slate-950/80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-[0_10px_30px_rgba(40,47,54,0.05)] flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<div class="text-2xl font-black text-sky-900 dark:text-sky-100 italic font-plus-jakarta-sans font-bold tracking-tight">far |</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="close-up portrait of a professional woman with a friendly expression in a brightly lit office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdCAypVtvzxbz5T58nGX4cnaFtXjtxnNhzsnsfNA59CxDrbQ09DTQsJ1ttcqjbLtOeMhBxLZOXLNB7k0ZtiOx5WRYYricbieAAUdgZ9eZTQQh_gETrP6oK72ZJwwun-1BfVYZvd090BNAVLqx09Mb85CAE1m_5t_smP-_vBgI15EBq5OTokMeig1gVKFkPgf8B0oE-Hw49PjwCv7QW2EXyCY3rJrb0VR06wwEPLruJA_tPUcScnRPa2E3mGVSkhNdaJXOcei8e6-nX"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-4xl mx-auto">
+<!-- Screen Header & Filters -->
+<section class="mb-8">
+<h1 class="headline-font text-3xl font-extrabold text-on-surface tracking-tight mb-6">Saved Jobs</h1>
+<!-- Asymmetric Filter Chips -->
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2.5 rounded-full bg-primary text-on-primary font-bold text-sm transition-all hover:shadow-lg active:scale-95">All</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-bold text-sm transition-all hover:bg-surface-container-highest active:scale-95">Recent</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-bold text-sm transition-all hover:bg-surface-container-highest active:scale-95">Expiring Soon</button>
+</div>
+</section>
+<!-- Job List Grid (Intentional Asymmetry via Staggered Spacing) -->
+<div class="grid grid-cols-1 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_10px_30px_rgba(40,47,54,0.05)] relative flex flex-col md:flex-row md:items-center gap-6 group transition-all hover:-translate-y-1">
+<div class="w-16 h-16 rounded-xl bg-surface-container-low flex items-center justify-center p-3">
+<img alt="Company Logo" class="w-full h-full object-contain" data-alt="minimalist modern tech company logo with geometric shapes in dark blue and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF_Mp1_D3_v39Gr1TSqk3ig1NVVERxJc0yFqTE523pAYc-KR2L2tWuTaQw6yQIu7WL3CxnDcbZkKCElICijCe8xj_vvuvlBKnIkVbjc6Ms4TF4VxP0vkaxLpdYc6HoguuWrdXpZIXjLmfQPgX0JMgRbJildzc3xJzY5i8OgnBW0bmwzLBt3ZWsDIuHAIKfu6o7p27d3b4chQgmUxHnYx8T4IkFlvTgwfFvpkl7ginqG0LBHsVjRI3cTRakOUD_TxtDVVe9pt1b62er"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<h2 class="headline-font text-xl font-bold text-on-surface mb-1">Senior Product Designer</h2>
+<p class="text-primary font-bold text-sm mb-2">Linear Technologies</p>
+</div>
+<button class="text-primary transition-transform active:scale-75">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+</div>
+<div class="flex flex-wrap items-center gap-4 mt-2">
+<div class="flex items-center gap-1 text-on-surface-variant text-xs font-bold uppercase tracking-widest font-label">
+<span class="material-symbols-outlined text-sm">location_on</span>
+              San Francisco, CA
+            </div>
+<div class="flex items-center gap-1 text-on-surface-variant text-xs font-bold uppercase tracking-widest font-label">
+<span class="material-symbols-outlined text-sm">schedule</span>
+              Saved 2h ago
+            </div>
+<div class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-[10px] font-black uppercase tracking-widest">
+              High Match
+            </div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_10px_30px_rgba(40,47,54,0.05)] relative flex flex-col md:flex-row md:items-center gap-6 group transition-all hover:-translate-y-1">
+<div class="w-16 h-16 rounded-xl bg-surface-container-low flex items-center justify-center p-3">
+<img alt="Company Logo" class="w-full h-full object-contain" data-alt="creative agency logo icon featuring abstract colorful shapes on a clean white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy_9RRIg0IQuDerT-NCQh9RkIrg2-YqaeXmkH-q4vx59agJB5rD1CY4A6TuzC9AHRt2tLDv9XhOxBqZaq-ckKO1K9_jrXgi1Me8U1r0lJwb39KmH4jknz7vPjLvhPPJOw05Idb6fAAs3zQtsFRsxO-7ih5bSzaFRHTT3bJ544LPRbd2XvZ9lCP8Nf7FkvofahXCc0qxy9nriy73YvdDliZB2YQqezmJVWdjR19Ne9YCWpvlKUqnUfp3P1KNTYwpy64to6xoU0by-DE"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<h2 class="headline-font text-xl font-bold text-on-surface mb-1">Visual Identity Lead</h2>
+<p class="text-primary font-bold text-sm mb-2">Palette Studios</p>
+</div>
+<button class="text-primary transition-transform active:scale-75">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+</div>
+<div class="flex flex-wrap items-center gap-4 mt-2">
+<div class="flex items-center gap-1 text-on-surface-variant text-xs font-bold uppercase tracking-widest font-label">
+<span class="material-symbols-outlined text-sm">location_on</span>
+              Remote / London
+            </div>
+<div class="flex items-center gap-1 text-on-surface-variant text-xs font-bold uppercase tracking-widest font-label">
+<span class="material-symbols-outlined text-sm">schedule</span>
+              Saved yesterday
+            </div>
+<div class="px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary-container text-[10px] font-black uppercase tracking-widest">
+              Expiring Soon
+            </div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_10px_30px_rgba(40,47,54,0.05)] relative flex flex-col md:flex-row md:items-center gap-6 group transition-all hover:-translate-y-1">
+<div class="w-16 h-16 rounded-xl bg-surface-container-low flex items-center justify-center p-3">
+<img alt="Company Logo" class="w-full h-full object-contain" data-alt="corporate enterprise logo with bold sans-serif lettering and a professional blue color palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBgFRNmXJ9lwwu_s2COkNeCClDb2R3FzoG00YsSbHj0uA75IHfPj-xydq9kodZ_jPYl0D0TAv8jLzu1qY8u1GQ17e7lmFRgQ6fCZ8O1DzthHe52E-ADOJSNEbzMQpPI0mo8Xv55ZSxchkupvjEv8WZaKiJ5UwPgyLNalaG23vzHRAf7KLqzIEKg-82ZCf00Us6Dz8gKHKBFZDJB5Qu4yOsB8cknhgiI7hpftHpZ8dOHUFmExTf9W6-Y1CL0uQTJ6mYjwjKLuVsMKSt"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<h2 class="headline-font text-xl font-bold text-on-surface mb-1">Growth Marketing Manager</h2>
+<p class="text-primary font-bold text-sm mb-2">ScaleFlow Inc.</p>
+</div>
+<button class="text-primary transition-transform active:scale-75">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+</div>
+<div class="flex flex-wrap items-center gap-4 mt-2">
+<div class="flex items-center gap-1 text-on-surface-variant text-xs font-bold uppercase tracking-widest font-label">
+<span class="material-symbols-outlined text-sm">location_on</span>
+              Austin, TX
+            </div>
+<div class="flex items-center gap-1 text-on-surface-variant text-xs font-bold uppercase tracking-widest font-label">
+<span class="material-symbols-outlined text-sm">schedule</span>
+              Saved 3 days ago
+            </div>
+</div>
+</div>
+</div>
+<!-- Empty State / Footer Tonal Shift -->
+<div class="mt-8 p-12 rounded-[2rem] bg-surface-container-low border-2 border-dashed border-outline-variant/20 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-5xl text-primary/20 mb-4">auto_awesome</span>
+<p class="text-on-surface-variant font-bold text-sm uppercase tracking-widest mb-2">Find More Roles</p>
+<p class="text-on-surface-variant/60 max-w-xs text-sm mb-6">Your dream role might be just a search away. We update listings every 15 minutes.</p>
+<button class="px-8 py-3 rounded-full bg-gradient-to-r from-primary-container to-primary text-on-primary font-bold shadow-lg shadow-primary/20 transition-all hover:scale-105 active:scale-95">Explore Jobs</button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-sky-50/80 dark:bg-slate-950/80 backdrop-blur-xl z-50 rounded-t-[1.5rem] shadow-[0_-4px_20px_rgba(40,47,54,0.05)]">
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 dark:hover:text-sky-100 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Jobs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 dark:hover:text-sky-100 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Pulse</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-sky-200/50 dark:bg-sky-900/50 text-sky-900 dark:text-sky-100 rounded-2xl px-4 py-1 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 dark:hover:text-sky-100 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">assignment_turned_in</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Tracker</span>
+</a>
+<a class="flex flex-col items-center justify-center text-sky-700/50 dark:text-sky-400/50 px-4 py-1 hover:text-sky-900 dark:hover:text-sky-100 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

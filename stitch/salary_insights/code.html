@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Salary Insights | FAR</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#003655",
+                    "secondary-fixed-dim": "#ffb554",
+                    "secondary": "#815100",
+                    "primary": "#006094",
+                    "surface-variant": "#d3deea",
+                    "inverse-surface": "#080f15",
+                    "on-error": "#ffefee",
+                    "primary-container": "#67bafd",
+                    "surface": "#f1f7ff",
+                    "primary-fixed-dim": "#58acef",
+                    "primary-fixed": "#67bafd",
+                    "surface-container": "#e0e9f4",
+                    "on-primary": "#ebf3ff",
+                    "on-tertiary-fixed-variant": "#006544",
+                    "on-background": "#282f36",
+                    "error-dim": "#9f0519",
+                    "tertiary-fixed-dim": "#58e7ab",
+                    "surface-dim": "#cad6e2",
+                    "surface-container-low": "#e9f2fb",
+                    "background": "#f1f7ff",
+                    "on-primary-fixed-variant": "#003f63",
+                    "outline-variant": "#a7aeb6",
+                    "secondary-container": "#ffc885",
+                    "surface-container-high": "#dae4ef",
+                    "on-tertiary-fixed": "#00452d",
+                    "on-surface-variant": "#555c64",
+                    "surface-tint": "#006094",
+                    "on-tertiary": "#c8ffe0",
+                    "secondary-fixed": "#ffc885",
+                    "on-tertiary-container": "#005a3c",
+                    "surface-bright": "#f1f7ff",
+                    "on-primary-fixed": "#001d31",
+                    "on-secondary": "#fff0e3",
+                    "primary-dim": "#005482",
+                    "on-surface": "#282f36",
+                    "on-secondary-fixed": "#4c2e00",
+                    "inverse-on-surface": "#969ea6",
+                    "error": "#b31b25",
+                    "tertiary-dim": "#005c3d",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#724700",
+                    "on-secondary-container": "#663f00",
+                    "tertiary-fixed": "#69f6b8",
+                    "error-container": "#fb5151",
+                    "secondary-dim": "#714600",
+                    "outline": "#70787f",
+                    "tertiary-container": "#69f6b8",
+                    "on-error-container": "#570008",
+                    "tertiary": "#006947",
+                    "inverse-primary": "#67bafd",
+                    "surface-container-highest": "#d3deea"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-transition {
+            background: linear-gradient(to bottom, rgba(241, 247, 255, 0.9), rgba(241, 247, 255, 0.6));
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-sky-50/80 dark:bg-slate-950/80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-[0_10px_30px_rgba(40,47,54,0.05)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-sky-800 dark:text-sky-300">menu</span>
+<span class="text-2xl font-bold tracking-tighter text-sky-700 dark:text-sky-400 font-headline">far |</span>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8">
+<a class="text-slate-500 hover:bg-sky-100/50 transition-colors px-2 py-1 rounded" href="#">Jobs</a>
+<a class="text-slate-500 hover:bg-sky-100/50 transition-colors px-2 py-1 rounded" href="#">Match</a>
+<a class="text-slate-500 hover:bg-sky-100/50 transition-colors px-2 py-1 rounded" href="#">Coach</a>
+<a class="font-bold text-sky-700 hover:bg-sky-100/50 transition-colors px-2 py-1 rounded" href="#">Insights</a>
+</nav>
+<img alt="User profile avatar" class="w-10 h-10 rounded-full object-cover ring-2 ring-primary-container" data-alt="Professional portrait of a man in his early 30s with a friendly expression, soft studio lighting, blurred office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk8PngbRf7C7RO_N3SympT2urKG9ii5gjEijWGgN41kNNaIZPa6SXtFRWK4IVtQzHDthSx1hkIYrna5TuTB3EaacTb73KycJpzEh1xwgnxMyYaYG187cN1VnX-ib8_2ayDVNq32RdvUnFvdRd2Im098Rq1D2DOA8ensFXgCW0gqCm1aBauEQKWu4bGmmex2W5Oxw0SOq7hkwLUwP4q1TojTxsCJtqKS_dhk_OdNuY2P42MYMDlb08vwfSH7MIdqfXle94gXh8RDVbl"/>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-5xl mx-auto space-y-10">
+<!-- Hero Title Section -->
+<section class="space-y-2">
+<div class="flex items-center gap-2 text-tertiary font-label tracking-widest text-xs uppercase font-bold">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">analytics</span>
+                Market Pulse: Salary
+            </div>
+<h1 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight text-on-surface">
+                Senior Product Designer <span class="text-primary-dim opacity-60 font-medium text-2xl block md:inline md:ml-2">(SF/Remote)</span>
+</h1>
+</section>
+<!-- Salary Gauge & Bento Stats -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Salary Gauge Card -->
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0_10px_30px_rgba(40,47,54,0.05)] relative overflow-hidden">
+<div class="flex justify-between items-start mb-12">
+<div>
+<h3 class="font-headline font-bold text-xl">Compensation Range</h3>
+<p class="text-on-surface-variant text-sm">Based on 1,240 verified reports in your region</p>
+</div>
+<div class="bg-secondary-container text-on-secondary-container px-4 py-2 rounded-full text-xs font-bold font-label">
+                        HIGH DEMAND
+                    </div>
+</div>
+<!-- Custom SVG Gauge -->
+<div class="relative py-12 flex flex-col items-center">
+<div class="w-full h-4 bg-surface-container-high rounded-full relative">
+<!-- Gradient Track -->
+<div class="absolute inset-y-0 left-[15%] right-[10%] bg-gradient-to-r from-primary-container via-primary to-primary-dim rounded-full"></div>
+<!-- Marker: Fair Market Value -->
+<div class="absolute left-[55%] -top-4 -bottom-4 w-1.5 bg-white border-4 border-primary rounded-full shadow-lg z-10"></div>
+<!-- Tooltip for FMV -->
+<div class="absolute left-[55%] -top-16 -translate-x-1/2 flex flex-col items-center">
+<div class="bg-primary text-on-primary px-4 py-2 rounded-xl text-lg font-bold shadow-xl">
+                                $195k
+                            </div>
+<div class="w-0 h-0 border-l-[6px] border-l-transparent border-r-[6px] border-r-transparent border-t-[8px] border-t-primary"></div>
+<span class="text-[10px] font-bold text-primary mt-1 uppercase tracking-tighter">Fair Market Value</span>
+</div>
+</div>
+<div class="w-full flex justify-between mt-6 px-2 text-on-surface-variant font-label text-xs font-bold">
+<span>$160K <br/><span class="opacity-50 font-normal">Entry Range</span></span>
+<span class="text-right">$220K <br/><span class="opacity-50 font-normal">Top Percentile</span></span>
+</div>
+</div>
+<!-- Subtle texture -->
+<div class="absolute bottom-0 right-0 w-32 h-32 opacity-5 translate-x-8 translate-y-8">
+<span class="material-symbols-outlined text-[10rem]">payments</span>
+</div>
+</div>
+<!-- Goal Input Card -->
+<div class="bg-primary bg-gradient-to-br from-primary to-primary-dim rounded-[2rem] p-8 text-on-primary shadow-xl flex flex-col justify-between">
+<div class="space-y-4">
+<div class="w-12 h-12 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">ads_click</span>
+</div>
+<h3 class="font-headline font-bold text-2xl">Set Your Target</h3>
+<p class="text-sky-100/80 text-sm leading-relaxed">Defining your floor and ceiling ensures you never settle during the final offer call.</p>
+</div>
+<div class="mt-8 space-y-4">
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 font-bold text-primary-container">$</span>
+<input class="w-full bg-white/10 border-none rounded-2xl py-4 pl-10 pr-4 text-white placeholder:text-sky-200/50 focus:ring-2 focus:ring-white/50 text-xl font-bold" placeholder="215,000" type="text"/>
+</div>
+<button class="w-full bg-surface-container-lowest text-primary py-4 rounded-full font-bold hover:scale-[1.02] transition-transform active:scale-95">
+                        Save Personal Goal
+                    </button>
+</div>
+</div>
+</section>
+<!-- Negotiation Section -->
+<section class="space-y-8">
+<div class="flex items-end justify-between">
+<h2 class="text-3xl font-headline font-extrabold text-on-surface">How to Negotiate</h2>
+<div class="h-1 w-24 bg-secondary rounded-full mb-2"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Equity Breakdown -->
+<div class="bg-surface-container-low rounded-3xl p-6 border-l-4 border-primary">
+<div class="flex items-center gap-3 mb-4">
+<div class="p-2 bg-primary-container/20 rounded-lg">
+<span class="material-symbols-outlined text-primary">account_balance_wallet</span>
+</div>
+<h4 class="font-bold text-lg">Equity Breakdown</h4>
+</div>
+<ul class="space-y-4">
+<li class="flex justify-between items-center">
+<span class="text-on-surface-variant text-sm">RSU Units</span>
+<span class="bg-white px-3 py-1 rounded-full text-xs font-bold text-on-surface">Standard</span>
+</li>
+<li class="flex justify-between items-center">
+<span class="text-on-surface-variant text-sm">Stock Options</span>
+<span class="bg-white px-3 py-1 rounded-full text-xs font-bold text-on-surface">Vesting 4yr</span>
+</li>
+</ul>
+<p class="mt-6 text-xs text-on-surface-variant italic leading-relaxed">RSUs are typically preferred for late-stage startups. Ask about the 'Strike Price'.</p>
+</div>
+<!-- Benefits Comparison -->
+<div class="bg-surface-container-low rounded-3xl p-6 border-l-4 border-tertiary">
+<div class="flex items-center gap-3 mb-4">
+<div class="p-2 bg-tertiary-container/20 rounded-lg">
+<span class="material-symbols-outlined text-tertiary">health_and_safety</span>
+</div>
+<h4 class="font-bold text-lg">Benefits Comparison</h4>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+<span class="text-sm font-medium">100% Medical/Dental</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+<span class="text-sm font-medium">401k Match up to 4%</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm">check_circle</span>
+<span class="text-sm font-medium">Unlimited PTO (min 3wks)</span>
+</div>
+</div>
+</div>
+<!-- Script Generator CTA -->
+<div class="lg:col-span-1 bg-secondary-container/30 rounded-3xl p-8 flex flex-col justify-center items-center text-center space-y-4 border-2 border-dashed border-secondary/20">
+<div class="w-16 h-16 bg-secondary text-on-secondary rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-3xl">psychology_alt</span>
+</div>
+<h4 class="font-headline font-bold text-xl">The script is ready.</h4>
+<p class="text-sm text-on-secondary-container">Generate a bespoke email or talk-track based on your target salary.</p>
+<button class="bg-secondary text-white px-8 py-3 rounded-full font-bold hover:bg-secondary-dim transition-colors flex items-center gap-2">
+                        Negotiation Script Generator
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Insight Card -->
+<section class="bg-white rounded-[2rem] p-10 flex flex-col md:flex-row gap-10 items-center shadow-[0_20px_50px_rgba(40,47,54,0.08)]">
+<div class="w-full md:w-1/3">
+<img alt="Career Coach Insight" class="rounded-2xl w-full h-64 object-cover shadow-inner" data-alt="Close up of a professional woman wearing glasses and a blazer, smiling confidently in a modern bright office environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnRQUXSSR-908B9UQhkPsXJyJHmlmkz_yYhxMQYNRuqrWCPaPPNS071D1qQ1sQzAh7wIp14ZiSApyPp3HV0rI3XFp33yM4ipTRThWdYiXpmScJnvpvL4zmMw9CqhQ5HItwAu3QvqjyjahZ_7JBvn9EqiAUYbcA6mTRAV6HIj0dMDWFEZgyt8mhatMNUa_gcD8NtIQofizt2U05rqFWA9Bq3ayPNXBLKXg3R7cFgMp_94688-LmdD75ht5J5aEQUA1X0JN4Hxmglae-"/>
+</div>
+<div class="w-full md:w-2/3 space-y-6">
+<div class="inline-block bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-lg text-xs font-black uppercase tracking-widest">Expert Advice</div>
+<h3 class="text-3xl font-headline font-extrabold text-on-surface leading-tight italic">"Don't just ask for more money; ask for more impact and the compensation that reflects it."</h3>
+<div class="flex items-center gap-4">
+<div class="h-0.5 w-12 bg-primary"></div>
+<span class="font-label font-bold text-sm text-primary uppercase">Sarah Chen, Principal Recruiter @ FAR</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl z-50 rounded-t-[1.5rem] shadow-[0_-10px_30px_rgba(40,47,54,0.05)]">
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-1.5 hover:text-sky-600 transition-colors active:scale-90 duration-150">
+<span class="material-symbols-outlined">work</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-1">Jobs</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-1.5 hover:text-sky-600 transition-colors active:scale-90 duration-150">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-1">Match</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-1.5 hover:text-sky-600 transition-colors active:scale-90 duration-150">
+<span class="material-symbols-outlined">record_voice_over</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-1">Coach</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-sky-100 dark:bg-sky-900/40 text-sky-800 dark:text-sky-200 rounded-2xl px-4 py-1.5 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-1">Insights</span>
+</button>
+</nav>
+</body></html>

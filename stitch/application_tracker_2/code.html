@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Application Tracker | FAR</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#58e7ab",
+                    "on-primary": "#ebf3ff",
+                    "on-surface-variant": "#555c64",
+                    "tertiary-container": "#69f6b8",
+                    "on-background": "#282f36",
+                    "inverse-surface": "#080f15",
+                    "surface-container-low": "#e9f2fb",
+                    "primary-fixed": "#67bafd",
+                    "secondary-dim": "#714600",
+                    "on-secondary-fixed-variant": "#724700",
+                    "inverse-primary": "#67bafd",
+                    "tertiary-fixed": "#69f6b8",
+                    "surface-container-highest": "#d3deea",
+                    "on-secondary": "#fff0e3",
+                    "on-tertiary-fixed-variant": "#006544",
+                    "tertiary": "#006947",
+                    "primary-container": "#67bafd",
+                    "secondary-fixed": "#ffc885",
+                    "inverse-on-surface": "#969ea6",
+                    "primary": "#006094",
+                    "outline-variant": "#a7aeb6",
+                    "on-primary-fixed": "#001d31",
+                    "surface-variant": "#d3deea",
+                    "secondary": "#815100",
+                    "secondary-fixed-dim": "#ffb554",
+                    "error-container": "#fb5151",
+                    "surface-tint": "#006094",
+                    "error": "#b31b25",
+                    "surface-bright": "#f1f7ff",
+                    "on-tertiary-container": "#005a3c",
+                    "surface-container-lowest": "#ffffff",
+                    "background": "#f1f7ff",
+                    "on-error": "#ffefee",
+                    "on-primary-container": "#003655",
+                    "primary-dim": "#005482",
+                    "primary-fixed-dim": "#58acef",
+                    "surface-dim": "#cad6e2",
+                    "surface": "#f1f7ff",
+                    "on-primary-fixed-variant": "#003f63",
+                    "outline": "#70787f",
+                    "on-tertiary-fixed": "#00452d",
+                    "surface-container-high": "#dae4ef",
+                    "surface-container": "#e0e9f4",
+                    "secondary-container": "#ffc885",
+                    "tertiary-dim": "#005c3d",
+                    "error-dim": "#9f0519",
+                    "on-secondary-container": "#663f00",
+                    "on-secondary-fixed": "#4c2e00",
+                    "on-surface": "#282f36",
+                    "on-tertiary": "#c8ffe0",
+                    "on-error-container": "#570008"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f1f7ff;
+            color: #282f36;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body selection:bg-primary-container/30">
+<!-- TopAppBar -->
+<header class="bg-[#f1f7ff] dark:bg-slate-900 backdrop-blur-xl bg-opacity-80 fixed top-0 w-full z-50 shadow-[0_10px_30px_rgba(40,47,54,0.05)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-sky-800 dark:text-sky-300">menu</span>
+<span class="text-2xl font-black text-[#006094] dark:text-sky-400 italic">far |</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container/20">
+<img alt="user profile picture" class="w-full h-full object-cover" data-alt="professional portrait of a young male creative director with warm lighting and a minimalist soft grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT17Kvy6e6HCSqJBOcmR72NSxtjxEwN-kBtyKe_5Ji_MMhbq4-gS99wARe-0G31vDBwvHCNKEwfG-N7w_xiMt1TwXJsXEpi-C2nkbTvaO3fRV0IXRwLXvcHdpcFKF8EyHjO1T4WCSR05pMbS37mRVoCpKKVuIdO-wHwaf24sKaj-Gnc-nk_Y9qOLRrEqsrl4_K4tiLaZ9yv8sqzbylE1y5w-q6-nk5Lt8YVE4E0pitQ_WUYUuLAe6uMP_rfZB-z2MDee427yr_rMgW"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-32 px-6 max-w-4xl mx-auto">
+<!-- Header Section -->
+<div class="mb-8">
+<h1 class="font-headline font-extrabold text-4xl text-on-background tracking-tight">Application Tracker</h1>
+<p class="text-on-surface-variant mt-2 font-medium">Monitoring your journey through 12 active roles.</p>
+</div>
+<!-- Filter Chips (Intentional Asymmetry) -->
+<div class="flex flex-wrap gap-2 mb-10 overflow-x-auto pb-2 no-scrollbar">
+<button class="bg-primary text-white px-5 py-2 rounded-full font-label text-xs font-bold uppercase tracking-wider">All Roles</button>
+<button class="bg-surface-container-low text-on-surface-variant hover:bg-white/50 px-5 py-2 rounded-full font-label text-xs font-bold uppercase tracking-wider transition-colors">Active</button>
+<button class="bg-surface-container-low text-on-surface-variant hover:bg-white/50 px-5 py-2 rounded-full font-label text-xs font-bold uppercase tracking-wider transition-colors">Interviews</button>
+<button class="bg-surface-container-low text-on-surface-variant hover:bg-white/50 px-5 py-2 rounded-full font-label text-xs font-bold uppercase tracking-wider transition-colors">Closed</button>
+</div>
+<!-- Application List -->
+<div class="space-y-6">
+<!-- Application Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_10px_30px_rgba(40,47,54,0.05)] flex flex-col md:flex-row md:items-center gap-6 border-l-4 border-secondary-container">
+<div class="w-16 h-16 rounded-xl bg-surface-container-low flex items-center justify-center p-3">
+<img alt="Company Logo" class="w-full h-full object-contain" data-alt="minimalist tech company logo with abstract blue geometric shapes on a clean white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXmG8rE73DDK8Lg2Yb6OQabLGeJTYH6j6q_3XWu70LVkrOGk5DPYaZhqg6zRbHSkWlcs3c40lN-7bpE2ke9roTreYoEWhppoeuHIB77s0W6gHRzWAMlKFhnZKZPXrnotaQSAE8jwzM27N0flljXm7EYuwpN5UhERhfS4jx-Gl2mUfjthV2cwLkIhNsw3UeqRoeyCHBYnBp4MSDiucsPqsG7IQM9nS23LrySg-Md6vcbidInyR5x5pXyNBylpl_RKbXVQJaysLzMArX"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Design Systems</span>
+<h2 class="font-headline font-bold text-xl text-on-background">Senior Product Designer</h2>
+<p class="font-medium text-primary">Lumina Tech Group</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="bg-secondary-container/20 text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Reviewing</span>
+</div>
+</div>
+<div class="mt-4 flex items-center gap-4 text-xs font-medium text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                            Applied Oct 12, 2023
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                            Remote
+                        </div>
+</div>
+</div>
+<div class="md:ml-4">
+<a class="w-full md:w-auto bg-primary text-white rounded-full px-6 py-2 font-label text-xs font-bold uppercase tracking-widest hover:scale-95 transition-transform duration-200 shadow-lg shadow-primary/20 text-center inline-block" href="{{DATA:SCREEN:SCREEN_18}}">View details</a>
+</div>
+</div>
+<!-- Application Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_10px_30px_rgba(40,47,54,0.05)] flex flex-col md:flex-row md:items-center gap-6 border-l-4 border-[#9333ea]">
+<div class="w-16 h-16 rounded-xl bg-surface-container-low flex items-center justify-center p-3">
+<img alt="Company Logo" class="w-full h-full object-contain" data-alt="corporate brand identity logo with modern circular motif in dark slate grey and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApqABTtFAugrGRrTdfrHrqz3oT4ULBRHmrb3lYp_4K3XjQ1pQnYw9t5Q0hQu3YPi7X1fSawvyXWTipyDnIiFxCV2kj1pnqC4Ti7K27cXQMcTy0ur5NSLGiFGT0bPiKl-sEVAfSYI3cBg2GbWo6gBlckwBFdBztlitAW6bbB-_NaE_wNpJNQ5-rKu1O-yAnFoyqX8hHsa3i4yj7CwFdlIzPS-BdWvEYwTrT8_PYd07CHTMqgApqTBtxuuWQt5oHj4RKfhkq_9kbuZ5w"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Product Strategy</span>
+<h2 class="font-headline font-bold text-xl text-on-background">Staff UX Researcher</h2>
+<p class="font-medium text-primary">Nexus Global</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="bg-[#9333ea]/10 text-[#9333ea] px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Interviewing</span>
+</div>
+</div>
+<div class="mt-4 flex items-center gap-4 text-xs font-medium text-on-surface-variant">
+<div class="flex items-center gap-1 text-tertiary font-bold">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">event</span>
+                            Next Interview: Tomorrow
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                            Applied Oct 05, 2023
+                        </div>
+</div>
+</div>
+<div class="md:ml-4">
+<a class="w-full md:w-auto bg-primary text-white rounded-full px-6 py-2 font-label text-xs font-bold uppercase tracking-widest hover:scale-95 transition-transform duration-200 shadow-lg shadow-primary/20 text-center inline-block" href="{{DATA:SCREEN:SCREEN_18}}">View details</a>
+</div>
+</div>
+<!-- Application Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_10px_30px_rgba(40,47,54,0.05)] flex flex-col md:flex-row md:items-center gap-6 border-l-4 border-tertiary">
+<div class="w-16 h-16 rounded-xl bg-surface-container-low flex items-center justify-center p-3">
+<img alt="Company Logo" class="w-full h-full object-contain" data-alt="vibrant modern startup logo with green gradients and organic leaf shapes on a white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsseVSu7No3h0aYmHT9n8N4bnkYQTm4enCeGoLalQtVgp_gG3BaJRMy7SBZmryQNhKGZOYR9HVLYugJZy-fSUBpdqnipzGTbIQ8fGLdK00D6qmepR4oR2kfkb62BeB61dhcdGH4k_29W7ydn9Tna4lImDM0qAb6yPtRpx9108B-COsjmoMpe686s39Az2usEQ1SSlFTqtzWpWQRNITMKgCo_BcBLmyvjhyAfMQiHGSOr7rSQFBKSyqro70F1pCFhcsM-yWO6TfzpjJ"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Engineering</span>
+<h2 class="font-headline font-bold text-xl text-on-background">Frontend Architect</h2>
+<p class="font-medium text-primary">EcoSystem Labs</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="bg-tertiary-container/30 text-on-tertiary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Offer</span>
+</div>
+</div>
+<div class="mt-4 flex items-center gap-4 text-xs font-medium text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                            Applied Sep 28, 2023
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">attach_money</span>
+                            $160k - $190k
+                        </div>
+</div>
+</div>
+<div class="md:ml-4">
+<button class="w-full md:w-auto bg-secondary text-white rounded-full px-6 py-2 font-label text-xs font-bold uppercase tracking-widest hover:scale-95 transition-transform duration-200 shadow-lg shadow-secondary/20">Review Offer</button>
+</div>
+</div>
+<!-- Application Card 4 -->
+<div class="bg-surface-container-lowest opacity-75 rounded-xl p-6 shadow-[0_10px_30px_rgba(40,47,54,0.05)] flex flex-col md:flex-row md:items-center gap-6 border-l-4 border-error">
+<div class="w-16 h-16 rounded-xl bg-surface-container-low flex items-center justify-center p-3 grayscale">
+<img alt="Company Logo" class="w-full h-full object-contain" data-alt="monochrome minimalist professional brand icon with sharp architectural lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3C6E9JdfG1n3q88FfUxj28gGhkBVwoo_Ztdte3zMPuac87jZzqGplJ1NNjfr89lEDv5uo1ed2MmV_SQ3Pl4gcMcOUNV_U03bGCAvOrbcO4f1hk5dTo1b5WBgjubsLGGYtW_NDUbuueETp4h94n9yuG5H4jg-jYly-BafsqpfJpIzDa1fQmjb8H-PPTJTNOQesjl-jE-3dtjV9c1LL0dGzxtbqwitKuw4rdkTV9u9o1nx4cwYDRVY3uHgBCqc0Yy-EDP4ebLri1g5l"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label text-[10px] uppercase tracking-widest font-bold text-on-surface-variant">Management</span>
+<h2 class="font-headline font-bold text-xl text-on-background">Design Lead</h2>
+<p class="font-medium text-primary">Veridian Partners</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="bg-error-container/20 text-error px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Rejected</span>
+</div>
+</div>
+<div class="mt-4 flex items-center gap-4 text-xs font-medium text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                            Applied Sep 15, 2023
+                        </div>
+</div>
+</div>
+<div class="md:ml-4">
+<button class="w-full md:w-auto bg-surface-container-highest text-on-surface-variant rounded-full px-6 py-2 font-label text-xs font-bold uppercase tracking-widest cursor-default">Position Closed</button>
+</div>
+</div>
+</div>
+<!-- Asymmetric Stats Section -->
+<div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-primary p-6 rounded-3xl text-white">
+<span class="font-label text-[10px] uppercase font-black tracking-widest opacity-80">Success Rate</span>
+<div class="text-4xl font-headline font-extrabold mt-2">24%</div>
+<p class="text-xs mt-4 opacity-70">Highest match in Design roles this month.</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-3xl md:col-span-2 flex justify-between items-end">
+<div>
+<span class="font-label text-[10px] uppercase font-black tracking-widest text-on-surface-variant">Interview Funnel</span>
+<div class="flex items-center gap-4 mt-4">
+<div class="flex flex-col items-center">
+<div class="w-8 bg-primary rounded-t-lg h-24"></div>
+<span class="text-[10px] font-bold mt-2 uppercase tracking-tighter">Applied</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-8 bg-primary/60 rounded-t-lg h-16"></div>
+<span class="text-[10px] font-bold mt-2 uppercase tracking-tighter">Screen</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-8 bg-primary/40 rounded-t-lg h-8"></div>
+<span class="text-[10px] font-bold mt-2 uppercase tracking-tighter">Panel</span>
+</div>
+</div>
+</div>
+<button class="bg-white/80 backdrop-blur text-primary p-3 rounded-2xl shadow-sm">
+<span class="material-symbols-outlined">analytics</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#f1f7ff]/90 dark:bg-slate-900/90 backdrop-blur-lg rounded-t-[1.5rem] z-50 shadow-[0_-10px_30px_rgba(40,47,54,0.08)]">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 p-2 hover:text-[#006094] dark:hover:text-sky-300" href="{{DATA:SCREEN:SCREEN_14}}">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Jobs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 p-2 hover:text-[#006094] dark:hover:text-sky-300" href="{{DATA:SCREEN:SCREEN_15}}">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Pulse</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 p-2 hover:text-[#006094] dark:hover:text-sky-300" href="{{DATA:SCREEN:SCREEN_16}}">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#006094] text-white rounded-2xl px-4 py-2 transition-all" href="{{DATA:SCREEN:SCREEN_17}}">
+<span class="material-symbols-outlined" data-icon="Assignment_turned_in">assignment_turned_in</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Tracker</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 p-2 hover:text-[#006094] dark:hover:text-sky-300" href="{{DATA:SCREEN:SCREEN_9}}">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Settings</span>
+</a>
+</nav>
+</body></html>
